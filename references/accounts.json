@@ -1,0 +1,101 @@
+[
+  {
+    "owner": "lenamkhanhh",
+    "repo": "geo-sweeps",
+    "max_parallel": 20,
+    "weight": 1.0,
+    "auth": {
+      "mode": "gh_default"
+    }
+  },
+  {
+    "owner": "KenGieth",
+    "repo": "geo-sweeps",
+    "max_parallel": 20,
+    "weight": 1.0,
+    "auth": {
+      "mode": "gh_default"
+    }
+  },
+  {
+    "owner": "lenamkhanh070820072-cloud",
+    "repo": "geo-sweeps",
+    "max_parallel": 20,
+    "weight": 1.0,
+    "auth": {
+      "mode": "gh_default"
+    }
+  },
+  {
+    "owner": "thegayaic-cpu",
+    "repo": "geo-sweeps",
+    "max_parallel": 20,
+    "weight": 1.0,
+    "auth": {
+      "mode": "gh_default"
+    }
+  },
+  {
+    "owner": "user07080403-lab",
+    "repo": "geo-sweeps",
+    "max_parallel": 20,
+    "weight": 1.0,
+    "auth": {
+      "mode": "gh_default"
+    }
+  },
+  {
+    "owner": "wibulord2k7",
+    "repo": "geo-sweeps",
+    "max_parallel": 20,
+    "weight": 1.0,
+    "auth": {
+      "mode": "gh_default"
+    }
+  },
+  {
+    "owner": "khanhdz36667",
+    "repo": "geo-sweeps",
+    "max_parallel": 20,
+    "weight": 1.0,
+    "auth": {
+      "mode": "gh_default"
+    }
+  },
+  {
+    "owner": "Nhan-cpp",
+    "repo": "geo-sweeps",
+    "max_parallel": 20,
+    "weight": 1.0,
+    "auth": {
+      "mode": "gh_default"
+    }
+  },
+  {
+    "owner": "huypham1042007-alt",
+    "repo": "geo-sweeps",
+    "max_parallel": 20,
+    "weight": 1.0,
+    "auth": {
+      "mode": "gh_default"
+    }
+  },
+  {
+    "owner": "KhangCloudOps",
+    "repo": "geo-sweeps",
+    "max_parallel": 20,
+    "weight": 1.0,
+    "auth": {
+      "mode": "gh_default"
+    }
+  },
+  {
+    "owner": "SkyHappyyy",
+    "repo": "geo-sweeps",
+    "max_parallel": 20,
+    "weight": 1.0,
+    "auth": {
+      "mode": "gh_default"
+    }
+  }
+]

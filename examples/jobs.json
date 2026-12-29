@@ -1,0 +1,13 @@
+[
+  {
+    "batch_id": "example-000",
+    "estimated_s": 10,
+    "solver_budget_s": 120,
+    "runs_per_job": 1,
+    "inputs": [],
+    "params": {
+      "seed": 42,
+      "commands": [["python", "-c", "print('Replace this command with the project task')"]]
+    }
+  }
+]

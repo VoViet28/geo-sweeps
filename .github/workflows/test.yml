@@ -1,0 +1,20 @@
+name: Test reusable orchestrator
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tools/gha_orchestrator/tests -v
+      - run: python geo.py --help
+      - run: python tests/test_reuse.py

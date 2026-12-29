@@ -1,3 +1,11 @@
-.coverage
 __pycache__/
-budget31v2/native/sparrow_reference
+*.pyc
+.venv/
+*.local.json
+*.key
+*.pem
+work/
+state/
+out/
+pack.enc
+result.enc
